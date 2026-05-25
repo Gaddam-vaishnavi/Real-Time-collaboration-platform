@@ -1,0 +1,191 @@
+# StudyCollab AI 🚀
+
+## Real-Time Collaboration Platform
+
+StudyCollab AI is a full-stack real-time collaboration platform developed using Node.js, Express.js, Socket.IO, MongoDB, and JWT Authentication.
+
+The platform enables users to communicate instantly through room-based real-time messaging with active user tracking and live typing indicators.
+
+---
+
+# ✨ Features
+
+- Real-time messaging using Socket.IO
+- Room-based communication system
+- Active users tracking
+- Typing indicator
+- JWT Authentication
+- Secure password hashing using bcrypt
+- MongoDB database integration
+- Responsive modern UI
+- Real-time event broadcasting
+- Scalable backend architecture
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+## Backend
+- Node.js
+- Express.js
+
+## Real-Time Communication
+- Socket.IO
+
+## Database
+- MongoDB Atlas
+- Mongoose
+
+## Authentication & Security
+- JWT Authentication
+- bcryptjs
+- dotenv
+
+---
+
+# 📂 Project Structure
+
+```text
+studycollab-ai/
+│
+├── public/
+│   ├── index.html
+│   ├── chat.html
+│   ├── style.css
+│   └── main.js
+│
+├── utils/
+│   ├── messages.js
+│   └── users.js
+│
+├── config/
+│   └── db.js
+│
+├── models/
+│   └── User.js
+│
+├── routes/
+│   └── auth.js
+│
+├── middleware/
+│
+├── .env
+├── .gitignore
+├── package.json
+└── index.js
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/studycollab-ai.git
+```
+
+---
+
+## 2️⃣ Open Project In VS Code
+
+```bash
+cd studycollab-ai
+code .
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+This installs all required packages from `package.json`.
+
+---
+
+## 4️⃣ Create `.env` File
+
+Create a `.env` file in the root directory and add:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+---
+
+## 5️⃣ Run Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+## 6️⃣ Open In Browser
+
+```text
+http://localhost:3000
+```
+
+---
+
+# 🔐 Authentication Features
+
+- User Registration
+- User Login
+- JWT Token Generation
+- Secure Password Encryption
+- Protected Backend Architecture
+
+---
+
+# 🚀 Real-Time Features
+
+- Instant messaging
+- Room broadcasting
+- Active users updates
+- Typing status updates
+- Live event handling
+
+---
+
+# 💡 Future Improvements
+
+- File sharing
+- Video/audio calling
+- React frontend
+- AI study assistant
+- Dark mode
+- Persistent chat history
+- User profile avatars
+
+---
+
+
+
+# ⭐ Project Highlights
+
+This project demonstrates:
+
+- Full-stack backend development
+- Real-time communication systems
+- WebSocket architecture
+- Authentication & authorization
+- MongoDB integration
+- Event-driven programming
+- Scalable backend structure
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
