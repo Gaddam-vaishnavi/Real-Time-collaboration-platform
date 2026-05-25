@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>StudyCollab AI</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Query String Parser -->
+  <script src="https://cdn.jsdelivr.net/npm/qs/dist/qs.js"></script>
+
+</head>
+
+<body>
+
+  <div class="chat-container">
+
+    <!-- HEADER -->
+    <header class="chat-header">
+
+      <h1>💬 StudyCollab AI</h1>
+
+      <a href="index.html" class="btn">
+        Leave Room
+      </a>
+
+    </header>
+
+    <!-- MAIN -->
+    <main class="chat-main">
+
+      <!-- SIDEBAR -->
+      <div class="chat-sidebar">
+
+        <h3>📚 Room Name</h3>
+
+        <h2 id="room-name">
+          JavaScript
+        </h2>
+
+        <h3>👥 Active Users</h3>
+
+        <!-- Dynamic Users -->
+        <ul id="users"></ul>
+
+      </div>
+
+      <!-- CHAT SECTION -->
+      <div class="chat-section">
+
+        <!-- Messages -->
+        <div class="chat-messages"></div>
+
+        <!-- Typing Indicator -->
+        <div id="typing-status"></div>
+
+      </div>
+
+    </main>
+
+    <!-- MESSAGE INPUT -->
+    <div class="chat-form-container">
+
+      <form id="chat-form">
+
+        <input
+          id="msg"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        />
+
+        <button type="submit" class="btn">
+          🚀 Send
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- SOCKET.IO -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- MAIN JS -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
